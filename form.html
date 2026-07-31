@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    <form action="">
+        <div>
+            <label for="text">text</label>
+            <input type="text" id="text" placeholder="Enter text">
+        </div>
+
+        <div>
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <div>
+            <label for="students">Students</label>
+            <input type="text" id="students" list="studentdata">
+            <datalist id="studentdata">
+                <option value="Ram">Ram</option>
+                <option value="Hari">Hari</option>
+                <option value="Shyam">Shyam</option>
+                <option value="Sita">Sita</option>
+            </datalist>
+            <!-- datalist le chai search garera dropdown option bata choose garna milxa -->
+        </div>
+
+        <div>
+            <label for="password">password</label>
+            <input type="password" id="password" placeholder="Enter your password" minlength="6" maxlength="20">
+        </div>
+
+        <div>
+            <label for="number">number</label>
+            <input type="number" id="number" placeholder="Enter your number" min="1" max="10">
+        </div>
+
+        <div>
+            <label for="date">date</label>
+            <input type="date" id="date">
+        </div>
+
+        <div>
+            <label for="time">time</label>
+            <input type="time" id="time">
+        </div>
+
+        <div>
+            <label for="datetime-local">Date and time</label>
+            <input type="datetime-local" id="datetime-local">
+        </div>
+
+        <div>
+            <label for="range">range</label>
+            <input type="range" id="range" min="1" max="5" step="1">
+        </div>
+
+        <div>
+            <label for="color">Color</label>
+            <input type="color" id="color">
+        </div>
+
+        <div>
+            <label for="tel">Phone Number</label>
+            <input type="tel" id="tel" placeholder="Enter your phone number" minlength="10" maxlength="10">
+        </div>
+
+        <div>
+            Gender
+            <input type="radio" name="Gender" id="male" value="male" checked>
+            <!-- checked le default ma yeuta radio option select garera basxa -->
+            <label for="male">male</label>
+
+            <input type="radio" name="Gender" id="female" value="female">
+            <label for="female">female</label>
+
+            <input type="radio" name="Gender" id="other" value="other">
+            <label for="other">Other</label>
+        </div>
+
+        <div>
+            <label>Checkbox</label>
+
+            <input type="checkbox" name="Checkbox" id="Cricket">
+            <label for="Cricket">Cricket</label>
+
+            <input type="checkbox" name="Checkbox" id="Football">
+            <label for="Football">Football</label>
+
+            <input type="checkbox" name="Checkbox" id="Swimming">
+            <label for="Swimming">Swimming</label>
+        </div>
+
+        <div>
+            <input type="file" name="file" id="file">
+
+        </div>
+
+        <div>
+            <input type="search" name="" id="" placeholder="Search" disabled>
+        </div>
+
+        <div>
+            <label for="textarea">Textarea</label>
+            <textarea name="textarea" id="textarea"></textarea>
+        </div>
+
+        <div>
+            <label for="select">Select</label>
+            <select id="select" name="select">
+                <option disabled selected>Please select an option</option>
+                <option value="Nepal">Nepal</option>
+                <option value="India">India</option>
+                <option value="China">China</option>
+                <option value="Other">Other</option>
+            </select>
+        </div>
+        <div>
+            <button>Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+</body>
+
+</html>

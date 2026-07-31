@@ -1,0 +1,21 @@
+.practice-table{
+    /* border: 2px solid black; */
+    /* size: 1000px; */
+    background-color: rgb(243, 227, 227);
+}
+
+/* .practice-table, */
+.practice-table th,
+.practice-table td{
+    /* padding: 3px; */
+      /* border-collapse: collapse; */
+        border: 1px solid black;
+
+    width: 100px;
+}
+
+.practice-table td{
+    padding: 10px;
+    padding-left: 5px;
+    text-align: center;
+}
