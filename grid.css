@@ -1,0 +1,11 @@
+/* Grid properties  */
+.grid-container{
+    border: 1px solid black;
+    padding: 1rem;
+}
+.grid-container .grid-box{
+    height: 100px;
+    width: 100px;
+    margin: 1rem;
+    background-color: deepskyblue;
+}

@@ -1,0 +1,324 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+/* Color Property */
+html{
+    font-size: 20px;
+    box-sizing: border-box;
+}
+h1{
+    color: red;
+    background-color: aqua;
+}
+        /* RGB(Red,Green,Blue) 0-255 
+        HEX - 0-9,A,B,C,D,E,F  #ff0000
+
+        Opacity 0-1
+        */
+.heading-2{
+    /* color: rgb(255,0,0); */
+    /* color: #ff0000; */
+    color: rgba(255,0,0,1);
+
+    /* text-gradient  */
+    background: linear-gradient(50deg,red ,blue,green,yellow);
+    background-clip: text;
+    color: transparent;
+}
+/* Gradient property */
+.gradient-box{
+    height: 200px;
+    width: 100%;
+    /* background-color: red; */
+    /* background: linear-gradient(to right,red,blue,green,yellow); */
+    background: linear-gradient(50deg,red ,blue,green,yellow);
+    /* background: linear-gradient(direction,starting color,end color); */
+
+    /* background: radial-gradient(red 50%,green,yellow); */
+}
+
+/* font properties */
+.heading-2{
+    font-family:helvetica;
+    background-color: whitesmoke;
+    font-size: 4rem;
+}
+.heading-1{
+    font-family:Courier;
+    font-size: 3rem;
+    font-weight: normal;   /* 100-900*/
+    font-style: italic;
+}
+
+/* Text Properties */
+.mern{
+
+    text-align: center;  /*left,right,center,justify*/
+    /* text-decoration:underline wavy; */
+    /* text-decoration:underline dotted; */
+    /* text-decoration:underline dashed; */
+    /* text-decoration:line-through; */
+    text-decoration:overline;
+
+    /* text-transform: uppercase; */
+    /* text-transform: lowercase; */
+    text-transform: capitalize;
+
+    text-shadow:0 0 5px red ;
+
+    /* text-shadow:horizontal shadow, vertical shadow, spread, color ; */
+
+    letter-spacing: 5px;
+
+    word-spacing: 50px;
+}
+
+.para{
+    text-align: justify;
+    line-height:2;
+}
+
+/* box-model properties */
+.box{
+    height: 100px;
+    width: 100px;
+    color: red;
+    background-color: aquamarine;
+
+    margin: 50px;  /*outer gap */
+    padding: 20px; /* inner gap*/
+    border: 10px solid black;/*boundary*/
+
+    margin-top: 10px;
+    padding-left: 50px;
+    border-right: 5px solid red;
+
+    margin-inline: 30px;  /*vertical margin*/
+    margin-block: 50px; /*horizontal margin*/
+    border-block:10px solid red;
+
+    box-sizing: border-box;
+
+}
+
+/* Display Properties  */
+.heading-display{
+    /* inline, block, inline-block, none, grid, flex  */
+    /* display: block; Takes full width  sabai thau ma margin linxa*/
+    /* display:inline; Takes only the required width. ra yesle content ko tala mathi margin lidaina. padding chai kaam garxa */
+    display:inline; 
+    text-align: right;
+    /* display: inline-block; same as inline tara yesma chai sabai margin kaam garxa */
+    /* display: none; hides the content  */
+}
+
+/* Flex property */
+/* parent div */
+.container{
+    height: 400px;
+    width: 100%;
+    background-color:aquamarine;
+    display: flex;
+    flex-direction: row;  /*content ko direction */
+    justify-content:center ; /*Main axis alignment : left,right,center,space-between, space-evenly, space-around*/
+    align-items:center ; /*Cross axis alignment :start,center,end*/
+    /*justify-content: space-between; /*first ko card lai left ma rakhxa last ko lai right ma ani baki ko bich ma*/
+    /*justify-content: space-evenly; /*sabai card ko bich same space rakhxa from the same position*/
+    gap: 10px; /*cards haru bich equal gap dinxa without any external margin */
+}
+.card{
+    height: 100px;
+    width: 100px;
+    background-color: darksalmon;
+    border: 1px solid black;
+
+    /* card vitra ko text center garna  */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* list properties  */
+.list{
+    list-style: square;
+}
+
+.list li:first-child{
+    color: red;
+}
+
+.list li:last-child{
+    color: blue;
+}
+
+.list li:nth-child(2n){
+    color: green;
+}
+
+/* Units properties : px, rem, em, in, cm, vh, vw*/
+/* vh= viewing height  */
+/* vw= viewing width  takes the space acc to screen's full size*/
+.units{
+    color:red;
+    font-size: 2cm;
+    border: 2px solid black ;
+}
+.unit-box{
+    height: 100vh;
+    background-color: antiquewhite;
+    width: 50%;
+    font-size: 20px;
+}
+.unit-box p{
+    font-size: 2em; /*em le parent ko size ko times garxa. yeta parent size 20px xa so 2em vaneko 2*20px garxa*/
+    /* rem le chai root html ko times ma linxa */
+    /*
+        em=relative to parent(relative to the div)
+        rem=relative to root(relative to html)
+    */
+    font-size: 1.5 rem;
+}
+.child-box{
+    height: 100px;
+    width: 50%;
+    background-color: aqua;
+}
+
+/* position properties  */
+/* positional propoerties negative ma ni dina milxa  */
+.positional-box{
+    height: 500px;
+    width: 500px;
+    background-color: gold;
+}
+.positional-child{
+    height: 200px;
+    width: 200px;
+    background-color: deeppink;
+    position: relative; /*child ko position relative to the parent*/
+    left: 50px;
+    top: 50px;
+
+    position: absolute; /*position relative to the root html only if the parent does not have any position property*/
+    /*if the parent has position:absolute,relative,etc then the position:absolute of the child becomes with respect to the parent*/
+    position: relative;
+}
+.fixed-child{
+    height: 200px;
+    width: 200px;
+    background-color: aqua;
+    right: 50px;
+    top: 50px;
+    position: fixed;
+}
+.sticky-child{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(42, 141, 22);
+        top: 5px;
+    position: sticky;
+}
+
+/* pseudo class(fake class) */
+.pseudo-class:hover{
+    color: red;
+}
+.pseudo-class:active{
+    color: green;
+}
+
+/* Overflow propoerties  */
+.para{
+    font-size: 1rem;
+    font-weight: normal;
+    background-color: antiquewhite;
+    border: 1px solid red;
+    height: 500px;
+    width: 500px;
+    overflow: hidden; /*overflow content lai hide garxa*/
+    overflow: auto; /*overflow content scroll garera herna milne. scroll bar visible only if needed*/
+    overflow: visible;
+    overflow: scroll;/*overflow content scroll garera herne. scroll bar always present yedi content dherai navaye pani*/
+}
+
+/* Table Properties  */
+/* .users-table{
+    border: 2px solid black;
+
+} */
+ .users-table,
+.users-table th,
+.users-table td{
+    border: 2px solid black;
+    border-collapse: collapse; /*table ko data bich border haru bich gap hunxa tyo hataidinxa */
+}
+
+.users-table td,
+.users-table th{
+    padding: 10px;
+    width: 200px;
+}
+.users-table th{
+    background-color: rgb(52, 51, 50);
+    color: white;
+}
+.users-table td:first-child,
+.users-table th:first-child{
+    /* padding: 10px; */
+    width: 300px;
+}
+.users-table tr:nth-child(2n) td{
+    background-color: bisque;
+}
+
+/* form properties  */
+.user-form{
+    background-color: #efefef;
+    padding-inline: 3rem;
+    padding-block: 1rem;
+    border: 1px solid rgb(34, 31, 31);
+    border-radius: 10px;
+    width: 50%;
+    box-sizing: border-box;
+    margin: auto;
+
+}   
+.user-form label{
+    font-size: 0.75rem;
+}
+.user-form select,
+.user-form textarea,
+.user-form input{
+    width: 100%;
+    font-size: 1rem;
+    border-radius: 15px;
+    padding: 0.3rem 0.5rem;
+} 
+.user-form input[type="color"]{
+    width: 50px;
+    border-radius: 0;
+    padding:0;
+}
+.user-form input[type="checkbox"]{
+    width: auto;
+    padding:0;
+}
+.user-form input[type="radio"]{
+    width: auto;
+    padding:0;
+}
+/* .user-form textarea{
+    width: 100%;
+    font-size: 1rem;
+    border-radius: 15px;
+    padding: 0.3rem 0.5rem;
+} */
+ .user-form button{
+    min-width: 200px;
+    /* max-width: ; */
+    font-size: 1rem;
+    padding: 0.25rem 1rem; /*0.25 top-bottom padding. 1rem left-right padding   */
+    border-radius: 1rem;
+    margin-top: 1rem;
+ }

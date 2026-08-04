@@ -257,7 +257,7 @@ input:disabled {
 
 /* Table properties  */
 
-.users-table,
+/* .users-table,
 .users-table th,
 .users-table td {
   border: 2px solid black;
@@ -283,7 +283,7 @@ input:disabled {
 
 .users-table tr:nth-child(2n) td {
   background-color: bisque;
-}
+} */
 
 /* Form properties  */
 
